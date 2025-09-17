@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="styles.css" rel="stylesheet" />
+    <title>Mastermind</title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <section id="rules">
+        <h1>Mastermind</h1>
+        <details>
+          <summary>How to play</summary>
+          <p>
+            How to play: One player (the Codemaker) secretly arranges a sequence
+            of colored pegs. The other player (the Codebreaker) tries to guess
+            the exact sequence within a limited number of turns. After each
+            guess, the Codemaker provides feedback using small pegs:
+          </p>
+          <ul>
+            <li>
+              <p>
+                A black (or red) peg means a color is correct and in the right
+                position.
+              </p>
+            </li>
+            <li>
+              <p>
+                A white peg means a color is correct but in the wrong position.
+              </p>
+            </li>
+            <li>
+              <p>No peg means the color does not appear in the code.</p>
+            </li>
+          </ul>
+          <p>
+            The Codebreaker keeps guessing until they either crack the code or
+            run out of attempts.
+          </p>
+        </details>
+      </section>
+      <section>
+        <div id="answer-wrapper" class="hidden">
+          <h2>Answer:</h2>
+          <div id="answer"></div>
+          <p id="result-text"></p>
+        </div>
+        <p id="turn-counter">Turn:</p>
+        <button class="button" id="reset-game">Reset Game</button>
+        <div id="container">
+          <div id="inputs-wrapper">
+            <h2>UserPlay</h2>
+            <div>
+              <ul id="inputs-list"></ul>
+              <div id="inputs-button">
+                <button
+                  class="peg peg--interactive"
+                  data-color="purple"
+                ></button>
+                <button class="peg peg--interactive" data-color="blue"></button>
+                <button
+                  class="peg peg--interactive"
+                  data-color="green"
+                ></button>
+                <button
+                  class="peg peg--interactive"
+                  data-color="yellow"
+                ></button>
+                <button
+                  class="peg peg--interactive"
+                  data-color="orange"
+                ></button>
+                <button class="peg peg--interactive" data-color="red"></button>
+              </div>
+              <div>
+                <button class="button" id="clean-input">Clean Input</button>
+                <button class="button" id="submit-input">Submit Input</button>
+              </div>
+            </div>
+          </div>
+          <div id="hints-wrapper">
+            <h2>Hints</h2>
+            <ul id="hints-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

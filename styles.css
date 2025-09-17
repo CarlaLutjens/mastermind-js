@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto Mono", monospace;
+}
+
+main {
+  background-color: grey;
+  width: 100%;
+  height: 100%;
+  padding: 4rem;
+}
+
+#rules {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+#rules > ul {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding-left: 55px;
+}
+
+#answer {
+  display: flex;
+}
+
+#container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+#inputs-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+#inputs-list {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: start;
+  height: var(--trys);
+}
+
+#inputs-list > li {
+  display: flex;
+}
+
+#inputs-button {
+  display: flex;
+}
+#hints-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  justify-content: space-between;
+}
+
+#hints-list {
+  padding-bottom: 105px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+#hints-list > li {
+  display: flex;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.button {
+  color: white;
+  background-color: #1e40af;
+  border-radius: 0.5rem;
+  border: 0.25rem solid #1e40af;
+  padding: 1rem 2rem 1rem 2rem;
+}
+
+.button:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.button:active {
+  border-color: #1e3a8a;
+  background-color: #1e3a8a;
+}
+
+.button:disabled {
+  background-color: #93c5fd;
+  border-color: #93c5fd;
+  opacity: 50%;
+  color: #e5e7eb;
+}
+
+.button:focus {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.peg {
+  --peg-bg: #999;
+
+  display: flex;
+  flex-direction: column;
+  border-radius: 50%;
+  width: 3.125rem;
+  height: 3.125rem;
+  border: none;
+  background: radial-gradient(circle at 30% 30%, #fff8, transparent 60%),
+    var(--peg-bg);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.peg--interactive {
+  cursor: pointer;
+}
+
+.peg--interactive:hover {
+  filter: brightness(1.08);
+}
+.peg--interactive:active {
+  transform: translateY(1px) scale(0.98);
+}
+.peg--interactive:focus-visible {
+  box-shadow: 0 0 0 3px #0000,
+    0 0 0 3px color-mix(in oklab, var(--peg-bg), white 60%);
+}
+
+.peg[data-color="purple"] {
+  --peg-bg: rebeccapurple;
+}
+.peg[data-color="blue"] {
+  --peg-bg: royalblue;
+}
+.peg[data-color="green"] {
+  --peg-bg: seagreen;
+}
+.peg[data-color="yellow"] {
+  --peg-bg: goldenrod;
+}
+.peg[data-color="orange"] {
+  --peg-bg: darkorange;
+}
+
+.peg[data-color="red"] {
+  --peg-bg: darkred;
+}
+
+.peg[data-color="black"] {
+  --peg-bg: #111;
+
+  height: 1.563rem;
+  width: 1.563rem;
+}
+.peg[data-color="white"] {
+  --peg-bg: #eee;
+
+  height: 1.563rem;
+  width: 1.563rem;
+}
